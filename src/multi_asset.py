@@ -8,9 +8,16 @@ from typing import Any
 import numpy as np
 import pandas as pd
 import requests
-import tkinter as tk
-from tkinter import messagebox, ttk
-from tkinter.scrolledtext import ScrolledText
+
+try:
+    import tkinter as tk
+    from tkinter import messagebox, ttk
+    from tkinter.scrolledtext import ScrolledText
+except Exception:
+    tk = None
+    messagebox = None
+    ttk = None
+    ScrolledText = Any
 
 
 FX_PAIRS: dict[str, tuple[str, str]] = {
@@ -411,6 +418,12 @@ class CryptoAnalyzer:
 
 class TradingAppGUI:
     def __init__(self, root: tk.Tk) -> None:
+        if tk is None or ttk is None or messagebox is None:
+            raise RuntimeError(
+                "Tkinter is not available in this environment. "
+                "Use the Streamlit interface instead of the desktop GUI."
+            )
+
         self.root = root
         self.root.title("Multi-Asset Trading Assistant (FX + Crypto)")
         self.root.geometry("1220x760")

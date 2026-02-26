@@ -263,39 +263,6 @@
         "documentation": {}
     },
     {
-        "label": "tkinter",
-        "kind": 6,
-        "isExtraImport": true,
-        "importPath": "tkinter",
-        "description": "tkinter",
-        "detail": "tkinter",
-        "documentation": {}
-    },
-    {
-        "label": "messagebox",
-        "importPath": "tkinter",
-        "description": "tkinter",
-        "isExtraImport": true,
-        "detail": "tkinter",
-        "documentation": {}
-    },
-    {
-        "label": "ttk",
-        "importPath": "tkinter",
-        "description": "tkinter",
-        "isExtraImport": true,
-        "detail": "tkinter",
-        "documentation": {}
-    },
-    {
-        "label": "ScrolledText",
-        "importPath": "tkinter.scrolledtext",
-        "description": "tkinter.scrolledtext",
-        "isExtraImport": true,
-        "detail": "tkinter.scrolledtext",
-        "documentation": {}
-    },
-    {
         "label": "streamlit",
         "kind": 6,
         "isExtraImport": true,
@@ -541,7 +508,7 @@
         "kind": 6,
         "importPath": "src.multi_asset",
         "description": "src.multi_asset",
-        "peekOfCode": "class TradingAppGUI:\n    def __init__(self, root: tk.Tk) -> None:\n        self.root = root\n        self.root.title(\"Multi-Asset Trading Assistant (FX + Crypto)\")\n        self.root.geometry(\"1220x760\")\n        self.root.protocol(\"WM_DELETE_WINDOW\", self._on_close)\n        self.forex_analyzer = ForexAnalyzer()\n        self.crypto_analyzer = CryptoAnalyzer()\n        self.forex_signals: list[SignalResult] = []\n        self.crypto_signals: list[SignalResult] = []",
+        "peekOfCode": "class TradingAppGUI:\n    def __init__(self, root: tk.Tk) -> None:\n        if tk is None or ttk is None or messagebox is None:\n            raise RuntimeError(\n                \"Tkinter is not available in this environment. \"\n                \"Use the Streamlit interface instead of the desktop GUI.\"\n            )\n        self.root = root\n        self.root.title(\"Multi-Asset Trading Assistant (FX + Crypto)\")\n        self.root.geometry(\"1220x760\")",
         "detail": "src.multi_asset",
         "documentation": {}
     },
