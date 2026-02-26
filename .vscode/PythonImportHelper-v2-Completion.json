@@ -1,0 +1,737 @@
+[
+    {
+        "label": "argparse",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "argparse",
+        "description": "argparse",
+        "detail": "argparse",
+        "documentation": {}
+    },
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "asdict",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "dataclass",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "asdict",
+        "importPath": "dataclasses",
+        "description": "dataclasses",
+        "isExtraImport": true,
+        "detail": "dataclasses",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "pandas",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pandas",
+        "description": "pandas",
+        "detail": "pandas",
+        "documentation": {}
+    },
+    {
+        "label": "yfinance",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "yfinance",
+        "description": "yfinance",
+        "detail": "yfinance",
+        "documentation": {}
+    },
+    {
+        "label": "numpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "numpy",
+        "description": "numpy",
+        "detail": "numpy",
+        "documentation": {}
+    },
+    {
+        "label": "Dict",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "List",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Literal",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timedelta",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "timezone",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "time",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "time",
+        "description": "time",
+        "detail": "time",
+        "documentation": {}
+    },
+    {
+        "label": "requests",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "requests",
+        "description": "requests",
+        "detail": "requests",
+        "documentation": {}
+    },
+    {
+        "label": "tkinter",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "tkinter",
+        "description": "tkinter",
+        "detail": "tkinter",
+        "documentation": {}
+    },
+    {
+        "label": "messagebox",
+        "importPath": "tkinter",
+        "description": "tkinter",
+        "isExtraImport": true,
+        "detail": "tkinter",
+        "documentation": {}
+    },
+    {
+        "label": "ttk",
+        "importPath": "tkinter",
+        "description": "tkinter",
+        "isExtraImport": true,
+        "detail": "tkinter",
+        "documentation": {}
+    },
+    {
+        "label": "ScrolledText",
+        "importPath": "tkinter.scrolledtext",
+        "description": "tkinter.scrolledtext",
+        "isExtraImport": true,
+        "detail": "tkinter.scrolledtext",
+        "documentation": {}
+    },
+    {
+        "label": "streamlit",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "streamlit",
+        "description": "streamlit",
+        "detail": "streamlit",
+        "documentation": {}
+    },
+    {
+        "label": "subprocess",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "subprocess",
+        "description": "subprocess",
+        "detail": "subprocess",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "Path",
+        "importPath": "pathlib",
+        "description": "pathlib",
+        "isExtraImport": true,
+        "detail": "pathlib",
+        "documentation": {}
+    },
+    {
+        "label": "render_app",
+        "importPath": "src.web_ui",
+        "description": "src.web_ui",
+        "isExtraImport": true,
+        "detail": "src.web_ui",
+        "documentation": {}
+    },
+    {
+        "label": "parse_args",
+        "kind": 2,
+        "importPath": "src.cli",
+        "description": "src.cli",
+        "peekOfCode": "def parse_args() -> argparse.Namespace:\n    parser = argparse.ArgumentParser(description=\"Educational Forex Trading Assistant\")\n    parser.add_argument(\"--symbol\", default=\"EURUSD=X\", help=\"Yahoo Finance symbol\")\n    parser.add_argument(\"--balance\", type=float, default=10000.0, help=\"Account balance\")\n    parser.add_argument(\"--risk\", type=float, default=0.5, help=\"Risk percentage per trade\")\n    return parser.parse_args()\ndef main() -> None:\n    args = parse_args()\n    plan = build_trade_plan(symbol=args.symbol, account_balance=args.balance, risk_pct=args.risk)\n    print(json.dumps(trade_plan_to_dict(plan), indent=2))",
+        "detail": "src.cli",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "src.cli",
+        "description": "src.cli",
+        "peekOfCode": "def main() -> None:\n    args = parse_args()\n    plan = build_trade_plan(symbol=args.symbol, account_balance=args.balance, risk_pct=args.risk)\n    print(json.dumps(trade_plan_to_dict(plan), indent=2))\nif __name__ == \"__main__\":\n    main()",
+        "detail": "src.cli",
+        "documentation": {}
+    },
+    {
+        "label": "RiskConfig",
+        "kind": 6,
+        "importPath": "src.config",
+        "description": "src.config",
+        "peekOfCode": "class RiskConfig:\n    max_risk_per_trade_pct: float = 1.0\n    default_reward_to_risk: float = 2.0\n    max_portfolio_heat_pct: float = 5.0\n@dataclass(frozen=True)\nclass SignalConfig:\n    fast_ema: int = 20\n    slow_ema: int = 50\n    rsi_window: int = 14\n    atr_window: int = 14",
+        "detail": "src.config",
+        "documentation": {}
+    },
+    {
+        "label": "SignalConfig",
+        "kind": 6,
+        "importPath": "src.config",
+        "description": "src.config",
+        "peekOfCode": "class SignalConfig:\n    fast_ema: int = 20\n    slow_ema: int = 50\n    rsi_window: int = 14\n    atr_window: int = 14\nDEFAULT_FX_SYMBOL = \"EURUSD=X\"\nHISTORY_LOOKBACK_DAYS = 365",
+        "detail": "src.config",
+        "documentation": {}
+    },
+    {
+        "label": "DEFAULT_FX_SYMBOL",
+        "kind": 5,
+        "importPath": "src.config",
+        "description": "src.config",
+        "peekOfCode": "DEFAULT_FX_SYMBOL = \"EURUSD=X\"\nHISTORY_LOOKBACK_DAYS = 365",
+        "detail": "src.config",
+        "documentation": {}
+    },
+    {
+        "label": "HISTORY_LOOKBACK_DAYS",
+        "kind": 5,
+        "importPath": "src.config",
+        "description": "src.config",
+        "peekOfCode": "HISTORY_LOOKBACK_DAYS = 365",
+        "detail": "src.config",
+        "documentation": {}
+    },
+    {
+        "label": "DataProviderError",
+        "kind": 6,
+        "importPath": "src.data_provider",
+        "description": "src.data_provider",
+        "peekOfCode": "class DataProviderError(RuntimeError):\n    pass\n@dataclass\nclass FxDataProvider:\n    lookback_days: int = HISTORY_LOOKBACK_DAYS\n    def get_ohlc(self, symbol: str, interval: str = \"1d\") -> pd.DataFrame:\n        try:\n            frame = yf.download(\n                tickers=symbol,\n                period=f\"{self.lookback_days}d\",",
+        "detail": "src.data_provider",
+        "documentation": {}
+    },
+    {
+        "label": "FxDataProvider",
+        "kind": 6,
+        "importPath": "src.data_provider",
+        "description": "src.data_provider",
+        "peekOfCode": "class FxDataProvider:\n    lookback_days: int = HISTORY_LOOKBACK_DAYS\n    def get_ohlc(self, symbol: str, interval: str = \"1d\") -> pd.DataFrame:\n        try:\n            frame = yf.download(\n                tickers=symbol,\n                period=f\"{self.lookback_days}d\",\n                interval=interval,\n                auto_adjust=False,\n                progress=False,",
+        "detail": "src.data_provider",
+        "documentation": {}
+    },
+    {
+        "label": "build_scenarios",
+        "kind": 2,
+        "importPath": "src.education",
+        "description": "src.education",
+        "peekOfCode": "def build_scenarios(direction: str, confidence: float) -> list[Scenario]:\n    conf = max(0.0, min(confidence, 100.0)) / 100.0\n    base = 0.45\n    edge = (conf - 0.5) * 0.35\n    if direction == \"LONG\":\n        bull = base + edge + 0.18\n        bear = 1.0 - bull - 0.12\n        neutral = 0.12\n    elif direction == \"SHORT\":\n        bear = base + edge + 0.18",
+        "detail": "src.education",
+        "documentation": {}
+    },
+    {
+        "label": "behavioral_guidance",
+        "kind": 2,
+        "importPath": "src.education",
+        "description": "src.education",
+        "peekOfCode": "def behavioral_guidance(direction: str, confidence: float, risk_pct: float) -> list[str]:\n    notes = [\n        \"Think in distributions: one trade means little; process quality matters.\",\n        \"Pre-define invalidation before entry. If invalidated, exit without negotiation.\",\n    ]\n    if confidence < 55:\n        notes.append(\"Edge is modest. Consider smaller size or waiting for cleaner structure.\")\n    if risk_pct > 1.0:\n        notes.append(\"Risk above 1% is aggressive for most developing traders.\")\n    if direction == \"FLAT\":",
+        "detail": "src.education",
+        "documentation": {}
+    },
+    {
+        "label": "build_trade_plan",
+        "kind": 2,
+        "importPath": "src.engine",
+        "description": "src.engine",
+        "peekOfCode": "def build_trade_plan(\n    symbol: str = DEFAULT_FX_SYMBOL,\n    account_balance: float = 10_000.0,\n    risk_pct: float = 0.5,\n    provider: FxDataProvider | None = None,\n    risk_config: RiskConfig | None = None,\n    signal_config: SignalConfig | None = None,\n) -> TradePlan:\n    provider = provider or FxDataProvider()\n    risk_cfg = risk_config or RiskConfig()",
+        "detail": "src.engine",
+        "documentation": {}
+    },
+    {
+        "label": "trade_plan_to_dict",
+        "kind": 2,
+        "importPath": "src.engine",
+        "description": "src.engine",
+        "peekOfCode": "def trade_plan_to_dict(plan: TradePlan) -> dict:\n    payload = asdict(plan)\n    payload[\"scenarios\"] = [asdict(s) for s in plan.scenarios]\n    return payload",
+        "detail": "src.engine",
+        "documentation": {}
+    },
+    {
+        "label": "ema",
+        "kind": 2,
+        "importPath": "src.indicators",
+        "description": "src.indicators",
+        "peekOfCode": "def ema(series: pd.Series, span: int) -> pd.Series:\n    return series.ewm(span=span, adjust=False).mean()\ndef rsi(series: pd.Series, period: int = 14) -> pd.Series:\n    delta = series.diff()\n    gains = np.where(delta > 0, delta, 0.0)\n    losses = np.where(delta < 0, -delta, 0.0)\n    avg_gain = pd.Series(gains, index=series.index).rolling(period).mean()\n    avg_loss = pd.Series(losses, index=series.index).rolling(period).mean()\n    rs = avg_gain / avg_loss.replace(0, np.nan)\n    values = 100 - (100 / (1 + rs))",
+        "detail": "src.indicators",
+        "documentation": {}
+    },
+    {
+        "label": "rsi",
+        "kind": 2,
+        "importPath": "src.indicators",
+        "description": "src.indicators",
+        "peekOfCode": "def rsi(series: pd.Series, period: int = 14) -> pd.Series:\n    delta = series.diff()\n    gains = np.where(delta > 0, delta, 0.0)\n    losses = np.where(delta < 0, -delta, 0.0)\n    avg_gain = pd.Series(gains, index=series.index).rolling(period).mean()\n    avg_loss = pd.Series(losses, index=series.index).rolling(period).mean()\n    rs = avg_gain / avg_loss.replace(0, np.nan)\n    values = 100 - (100 / (1 + rs))\n    return values.fillna(50.0)\ndef atr(df: pd.DataFrame, period: int = 14) -> pd.Series:",
+        "detail": "src.indicators",
+        "documentation": {}
+    },
+    {
+        "label": "atr",
+        "kind": 2,
+        "importPath": "src.indicators",
+        "description": "src.indicators",
+        "peekOfCode": "def atr(df: pd.DataFrame, period: int = 14) -> pd.Series:\n    high = df[\"High\"]\n    low = df[\"Low\"]\n    close = df[\"Close\"]\n    tr_1 = high - low\n    tr_2 = (high - close.shift(1)).abs()\n    tr_3 = (low - close.shift(1)).abs()\n    true_range = pd.concat([tr_1, tr_2, tr_3], axis=1).max(axis=1)\n    return true_range.rolling(period).mean().bfill()",
+        "detail": "src.indicators",
+        "documentation": {}
+    },
+    {
+        "label": "MarketSnapshot",
+        "kind": 6,
+        "importPath": "src.models",
+        "description": "src.models",
+        "peekOfCode": "class MarketSnapshot:\n    symbol: str\n    close: float\n    fast_ema: float\n    slow_ema: float\n    rsi: float\n    atr: float\n    atr_pct: float\n@dataclass(frozen=True)\nclass Scenario:",
+        "detail": "src.models",
+        "documentation": {}
+    },
+    {
+        "label": "Scenario",
+        "kind": 6,
+        "importPath": "src.models",
+        "description": "src.models",
+        "peekOfCode": "class Scenario:\n    name: str\n    probability: float\n    narrative: str\n@dataclass(frozen=True)\nclass TradePlan:\n    symbol: str\n    direction: Direction\n    confidence: float\n    entry: float",
+        "detail": "src.models",
+        "documentation": {}
+    },
+    {
+        "label": "TradePlan",
+        "kind": 6,
+        "importPath": "src.models",
+        "description": "src.models",
+        "peekOfCode": "class TradePlan:\n    symbol: str\n    direction: Direction\n    confidence: float\n    entry: float\n    stop_loss: float\n    take_profit: float\n    risk_amount: float\n    position_units: float\n    regime: str",
+        "detail": "src.models",
+        "documentation": {}
+    },
+    {
+        "label": "Direction",
+        "kind": 5,
+        "importPath": "src.models",
+        "description": "src.models",
+        "peekOfCode": "Direction = Literal[\"LONG\", \"SHORT\", \"FLAT\"]\n@dataclass(frozen=True)\nclass MarketSnapshot:\n    symbol: str\n    close: float\n    fast_ema: float\n    slow_ema: float\n    rsi: float\n    atr: float\n    atr_pct: float",
+        "detail": "src.models",
+        "documentation": {}
+    },
+    {
+        "label": "SignalResult",
+        "kind": 6,
+        "importPath": "src.multi_asset",
+        "description": "src.multi_asset",
+        "peekOfCode": "class SignalResult:\n    symbol: str\n    asset_class: str\n    action: str\n    trend: str\n    momentum_pct: float\n    volatility_pct: float\n    risk_profile: str\n    risk_reward: float\n    confidence: float",
+        "detail": "src.multi_asset",
+        "documentation": {}
+    },
+    {
+        "label": "ForexAnalyzer",
+        "kind": 6,
+        "importPath": "src.multi_asset",
+        "description": "src.multi_asset",
+        "peekOfCode": "class ForexAnalyzer:\n    data_source = \"https://frankfurter.dev/\"\n    def analyze(self) -> list[SignalResult]:\n        signals: list[SignalResult] = []\n        for pair in FX_PAIRS:\n            data = fetch_forex_data(pair)\n            signals.append(generate_forex_signal(pair, data))\n        return signals\nclass CryptoAnalyzer:\n    data_source = \"https://api.coingecko.com/api/v3\"",
+        "detail": "src.multi_asset",
+        "documentation": {}
+    },
+    {
+        "label": "CryptoAnalyzer",
+        "kind": 6,
+        "importPath": "src.multi_asset",
+        "description": "src.multi_asset",
+        "peekOfCode": "class CryptoAnalyzer:\n    data_source = \"https://api.coingecko.com/api/v3\"\n    def analyze(self, avg_fx_volatility: float) -> list[SignalResult]:\n        signals: list[SignalResult] = []\n        for asset in CRYPTO_ASSETS:\n            data = fetch_crypto_data(asset)\n            signals.append(generate_crypto_signal(asset, data, avg_fx_volatility=avg_fx_volatility))\n        return signals\nclass TradingAppGUI:\n    def __init__(self, root: tk.Tk) -> None:",
+        "detail": "src.multi_asset",
+        "documentation": {}
+    },
+    {
+        "label": "TradingAppGUI",
+        "kind": 6,
+        "importPath": "src.multi_asset",
+        "description": "src.multi_asset",
+        "peekOfCode": "class TradingAppGUI:\n    def __init__(self, root: tk.Tk) -> None:\n        self.root = root\n        self.root.title(\"Multi-Asset Trading Assistant (FX + Crypto)\")\n        self.root.geometry(\"1220x760\")\n        self.root.protocol(\"WM_DELETE_WINDOW\", self._on_close)\n        self.forex_analyzer = ForexAnalyzer()\n        self.crypto_analyzer = CryptoAnalyzer()\n        self.forex_signals: list[SignalResult] = []\n        self.crypto_signals: list[SignalResult] = []",
+        "detail": "src.multi_asset",
+        "documentation": {}
+    },
+    {
+        "label": "fetch_forex_data",
+        "kind": 2,
+        "importPath": "src.multi_asset",
+        "description": "src.multi_asset",
+        "peekOfCode": "def fetch_forex_data(pair: str, lookback_days: int = 120) -> pd.DataFrame:\n    if pair not in FX_PAIRS:\n        raise ValueError(f\"Unsupported FX pair: {pair}\")\n    base, quote = FX_PAIRS[pair]\n    end_date = datetime.now(timezone.utc).date()\n    start_date = end_date - timedelta(days=lookback_days)\n    url = f\"https://api.frankfurter.dev/v1/{start_date.isoformat()}..{end_date.isoformat()}\"\n    payload = _safe_get(url, {\"base\": base, \"symbols\": quote})\n    rates = payload.get(\"rates\", {})\n    if not rates:",
+        "detail": "src.multi_asset",
+        "documentation": {}
+    },
+    {
+        "label": "fetch_crypto_data",
+        "kind": 2,
+        "importPath": "src.multi_asset",
+        "description": "src.multi_asset",
+        "peekOfCode": "def fetch_crypto_data(asset: str, lookback_days: int = 120) -> pd.DataFrame:\n    if asset not in CRYPTO_ASSETS:\n        raise ValueError(f\"Unsupported crypto asset: {asset}\")\n    now_ts = time.time()\n    cached = _CRYPTO_HISTORY_CACHE.get(asset)\n    if cached is not None:\n        cached_at, cached_frame = cached\n        if (now_ts - cached_at) < CRYPTO_CACHE_SECONDS:\n            return cached_frame.copy()\n    coin_id = CRYPTO_ASSETS[asset]",
+        "detail": "src.multi_asset",
+        "documentation": {}
+    },
+    {
+        "label": "calculate_indicators",
+        "kind": 2,
+        "importPath": "src.multi_asset",
+        "description": "src.multi_asset",
+        "peekOfCode": "def calculate_indicators(\n    data: pd.DataFrame,\n    short_window: int,\n    long_window: int,\n    momentum_window: int,\n) -> dict[str, float | str]:\n    prices = data[\"Close\"].astype(float)\n    returns = prices.pct_change()\n    short_ma = float(prices.rolling(short_window).mean().iloc[-1])\n    long_ma = float(prices.rolling(long_window).mean().iloc[-1])",
+        "detail": "src.multi_asset",
+        "documentation": {}
+    },
+    {
+        "label": "generate_forex_signal",
+        "kind": 2,
+        "importPath": "src.multi_asset",
+        "description": "src.multi_asset",
+        "peekOfCode": "def generate_forex_signal(pair: str, data: pd.DataFrame) -> SignalResult:\n    ind = calculate_indicators(data, short_window=5, long_window=20, momentum_window=5)\n    trend = str(ind[\"trend\"])\n    momentum_pct = float(ind[\"momentum_pct\"])\n    volatility_pct = float(ind[\"volatility_pct\"])\n    if ind[\"short_ma\"] > ind[\"long_ma\"] and momentum_pct > 0.2:\n        action = \"BUY\"\n    elif ind[\"short_ma\"] < ind[\"long_ma\"] and momentum_pct < -0.2:\n        action = \"SELL\"\n    else:",
+        "detail": "src.multi_asset",
+        "documentation": {}
+    },
+    {
+        "label": "generate_crypto_signal",
+        "kind": 2,
+        "importPath": "src.multi_asset",
+        "description": "src.multi_asset",
+        "peekOfCode": "def generate_crypto_signal(asset: str, data: pd.DataFrame, avg_fx_volatility: float) -> SignalResult:\n    ind = calculate_indicators(data, short_window=7, long_window=21, momentum_window=7)\n    trend = str(ind[\"trend\"])\n    momentum_pct = float(ind[\"momentum_pct\"])\n    volatility_pct = float(ind[\"volatility_pct\"])\n    trend_up = bool(ind[\"short_ma\"] > ind[\"long_ma\"])\n    market_strength = _crypto_market_strength(trend_up, momentum_pct, volatility_pct)\n    relative_vol = volatility_pct / max(avg_fx_volatility, 1e-6)\n    if market_strength == HIGH_VOLATILITY_RISK:\n        action = \"HOLD\"",
+        "detail": "src.multi_asset",
+        "documentation": {}
+    },
+    {
+        "label": "build_forex_tab",
+        "kind": 2,
+        "importPath": "src.multi_asset",
+        "description": "src.multi_asset",
+        "peekOfCode": "def build_forex_tab(app: TradingAppGUI) -> None:\n    app.build_forex_tab()\ndef build_crypto_tab(app: TradingAppGUI) -> None:\n    app.build_crypto_tab()",
+        "detail": "src.multi_asset",
+        "documentation": {}
+    },
+    {
+        "label": "build_crypto_tab",
+        "kind": 2,
+        "importPath": "src.multi_asset",
+        "description": "src.multi_asset",
+        "peekOfCode": "def build_crypto_tab(app: TradingAppGUI) -> None:\n    app.build_crypto_tab()",
+        "detail": "src.multi_asset",
+        "documentation": {}
+    },
+    {
+        "label": "HIGH_VOLATILITY_RISK",
+        "kind": 5,
+        "importPath": "src.multi_asset",
+        "description": "src.multi_asset",
+        "peekOfCode": "HIGH_VOLATILITY_RISK = \"High Volatility Risk\"\nSIMULATION_ERROR_TITLE = \"Simulation Error\"\nFOREX_AUTO_REFRESH_MS = 1_000\nCRYPTO_AUTO_REFRESH_MS = 1_000\nCRYPTO_CACHE_SECONDS = 60\n_CRYPTO_HISTORY_CACHE: dict[str, tuple[float, pd.DataFrame]] = {}\n@dataclass(frozen=True)\nclass SignalResult:\n    symbol: str\n    asset_class: str",
+        "detail": "src.multi_asset",
+        "documentation": {}
+    },
+    {
+        "label": "SIMULATION_ERROR_TITLE",
+        "kind": 5,
+        "importPath": "src.multi_asset",
+        "description": "src.multi_asset",
+        "peekOfCode": "SIMULATION_ERROR_TITLE = \"Simulation Error\"\nFOREX_AUTO_REFRESH_MS = 1_000\nCRYPTO_AUTO_REFRESH_MS = 1_000\nCRYPTO_CACHE_SECONDS = 60\n_CRYPTO_HISTORY_CACHE: dict[str, tuple[float, pd.DataFrame]] = {}\n@dataclass(frozen=True)\nclass SignalResult:\n    symbol: str\n    asset_class: str\n    action: str",
+        "detail": "src.multi_asset",
+        "documentation": {}
+    },
+    {
+        "label": "FOREX_AUTO_REFRESH_MS",
+        "kind": 5,
+        "importPath": "src.multi_asset",
+        "description": "src.multi_asset",
+        "peekOfCode": "FOREX_AUTO_REFRESH_MS = 1_000\nCRYPTO_AUTO_REFRESH_MS = 1_000\nCRYPTO_CACHE_SECONDS = 60\n_CRYPTO_HISTORY_CACHE: dict[str, tuple[float, pd.DataFrame]] = {}\n@dataclass(frozen=True)\nclass SignalResult:\n    symbol: str\n    asset_class: str\n    action: str\n    trend: str",
+        "detail": "src.multi_asset",
+        "documentation": {}
+    },
+    {
+        "label": "CRYPTO_AUTO_REFRESH_MS",
+        "kind": 5,
+        "importPath": "src.multi_asset",
+        "description": "src.multi_asset",
+        "peekOfCode": "CRYPTO_AUTO_REFRESH_MS = 1_000\nCRYPTO_CACHE_SECONDS = 60\n_CRYPTO_HISTORY_CACHE: dict[str, tuple[float, pd.DataFrame]] = {}\n@dataclass(frozen=True)\nclass SignalResult:\n    symbol: str\n    asset_class: str\n    action: str\n    trend: str\n    momentum_pct: float",
+        "detail": "src.multi_asset",
+        "documentation": {}
+    },
+    {
+        "label": "CRYPTO_CACHE_SECONDS",
+        "kind": 5,
+        "importPath": "src.multi_asset",
+        "description": "src.multi_asset",
+        "peekOfCode": "CRYPTO_CACHE_SECONDS = 60\n_CRYPTO_HISTORY_CACHE: dict[str, tuple[float, pd.DataFrame]] = {}\n@dataclass(frozen=True)\nclass SignalResult:\n    symbol: str\n    asset_class: str\n    action: str\n    trend: str\n    momentum_pct: float\n    volatility_pct: float",
+        "detail": "src.multi_asset",
+        "documentation": {}
+    },
+    {
+        "label": "clamp",
+        "kind": 2,
+        "importPath": "src.risk",
+        "description": "src.risk",
+        "peekOfCode": "def clamp(value: float, min_value: float, max_value: float) -> float:\n    return max(min_value, min(value, max_value))\ndef calculate_risk_amount(account_balance: float, risk_pct: float) -> float:\n    safe_pct = clamp(risk_pct, 0.1, 2.0)\n    return account_balance * (safe_pct / 100.0)\ndef position_size_units(risk_amount: float, entry: float, stop: float) -> float:\n    stop_distance = abs(entry - stop)\n    if stop_distance <= 0:\n        return 0.0\n    return risk_amount / stop_distance",
+        "detail": "src.risk",
+        "documentation": {}
+    },
+    {
+        "label": "calculate_risk_amount",
+        "kind": 2,
+        "importPath": "src.risk",
+        "description": "src.risk",
+        "peekOfCode": "def calculate_risk_amount(account_balance: float, risk_pct: float) -> float:\n    safe_pct = clamp(risk_pct, 0.1, 2.0)\n    return account_balance * (safe_pct / 100.0)\ndef position_size_units(risk_amount: float, entry: float, stop: float) -> float:\n    stop_distance = abs(entry - stop)\n    if stop_distance <= 0:\n        return 0.0\n    return risk_amount / stop_distance\ndef build_levels(direction: str, entry: float, atr_value: float, rr: float) -> tuple[float, float]:\n    stop_distance = max(atr_value * 1.2, entry * 0.002)",
+        "detail": "src.risk",
+        "documentation": {}
+    },
+    {
+        "label": "position_size_units",
+        "kind": 2,
+        "importPath": "src.risk",
+        "description": "src.risk",
+        "peekOfCode": "def position_size_units(risk_amount: float, entry: float, stop: float) -> float:\n    stop_distance = abs(entry - stop)\n    if stop_distance <= 0:\n        return 0.0\n    return risk_amount / stop_distance\ndef build_levels(direction: str, entry: float, atr_value: float, rr: float) -> tuple[float, float]:\n    stop_distance = max(atr_value * 1.2, entry * 0.002)\n    if direction == \"LONG\":\n        stop_loss = entry - stop_distance\n        take_profit = entry + (stop_distance * rr)",
+        "detail": "src.risk",
+        "documentation": {}
+    },
+    {
+        "label": "build_levels",
+        "kind": 2,
+        "importPath": "src.risk",
+        "description": "src.risk",
+        "peekOfCode": "def build_levels(direction: str, entry: float, atr_value: float, rr: float) -> tuple[float, float]:\n    stop_distance = max(atr_value * 1.2, entry * 0.002)\n    if direction == \"LONG\":\n        stop_loss = entry - stop_distance\n        take_profit = entry + (stop_distance * rr)\n    elif direction == \"SHORT\":\n        stop_loss = entry + stop_distance\n        take_profit = entry - (stop_distance * rr)\n    else:\n        stop_loss = entry",
+        "detail": "src.risk",
+        "documentation": {}
+    },
+    {
+        "label": "SignalOutput",
+        "kind": 6,
+        "importPath": "src.signals",
+        "description": "src.signals",
+        "peekOfCode": "class SignalOutput:\n    direction: Direction\n    confidence: float\n    regime: str\n    scores: dict[str, float]\n    reasons: list[str]\ndef classify_regime(snapshot: MarketSnapshot) -> str:\n    if snapshot.atr_pct > 1.2:\n        vol_regime = \"high-vol\"\n    elif snapshot.atr_pct < 0.5:",
+        "detail": "src.signals",
+        "documentation": {}
+    },
+    {
+        "label": "classify_regime",
+        "kind": 2,
+        "importPath": "src.signals",
+        "description": "src.signals",
+        "peekOfCode": "def classify_regime(snapshot: MarketSnapshot) -> str:\n    if snapshot.atr_pct > 1.2:\n        vol_regime = \"high-vol\"\n    elif snapshot.atr_pct < 0.5:\n        vol_regime = \"low-vol\"\n    else:\n        vol_regime = \"normal-vol\"\n    trend = \"uptrend\" if snapshot.fast_ema > snapshot.slow_ema else \"downtrend\"\n    return f\"{trend} / {vol_regime}\"\ndef score_signal(snapshot: MarketSnapshot) -> SignalOutput:",
+        "detail": "src.signals",
+        "documentation": {}
+    },
+    {
+        "label": "score_signal",
+        "kind": 2,
+        "importPath": "src.signals",
+        "description": "src.signals",
+        "peekOfCode": "def score_signal(snapshot: MarketSnapshot) -> SignalOutput:\n    trend_score = 1.0 if snapshot.fast_ema > snapshot.slow_ema else -1.0\n    if snapshot.rsi > 60:\n        momentum_score = 0.8\n    elif snapshot.rsi < 40:\n        momentum_score = -0.8\n    else:\n        momentum_score = 0.0\n    volatility_penalty = -0.4 if snapshot.atr_pct > 1.5 else 0.0\n    total = trend_score + momentum_score + volatility_penalty",
+        "detail": "src.signals",
+        "documentation": {}
+    },
+    {
+        "label": "render_app",
+        "kind": 2,
+        "importPath": "src.web_ui",
+        "description": "src.web_ui",
+        "peekOfCode": "def render_app() -> None:\n    st.set_page_config(page_title=\"Multi-Asset Trading Assistant\", layout=\"wide\")\n    st.title(\"Multi-Asset Trading Assistant (FX + Crypto)\")\n    with st.sidebar:\n        st.subheader(\"Risk Settings\")\n        balance = st.number_input(\"Account Balance\", min_value=100.0, value=10_000.0, step=100.0)\n        risk_pct = st.number_input(\"Risk Per Trade (%)\", min_value=0.1, value=1.0, step=0.1)\n        risk_budget = balance * (risk_pct / 100.0)\n        st.caption(f\"Risk budget per trade: ${risk_budget:,.2f}\")\n        if st.button(\"Refresh Data\", use_container_width=True):",
+        "detail": "src.web_ui",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "app",
+        "description": "app",
+        "peekOfCode": "def main() -> None:\n    if _is_streamlit_context():\n        render_app()\n    else:\n        raise SystemExit(_run_via_streamlit())\nif __name__ == \"__main__\":\n    main()",
+        "detail": "app",
+        "documentation": {}
+    }
+]
